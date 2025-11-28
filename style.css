@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "poppins", sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 46px 0px;
+}
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 40%;
+}
+
+li > a {
+  /* font-family: Mulish; */
+  font-weight: 400;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1f1534;
+}
+
+li > a:hover {
+  /* font-family: Mulish; */
+  font-weight: 700;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1f1534;
+}
+
+.left > h1 {
+  /* font-family: Mulish; */
+  font-weight: 700;
+  font-size: 45px;
+  leading-trim: NONE;
+  line-height: 56px;
+  letter-spacing: 0%;
+}
+
+.left > p {
+  font-family: Mulish;
+  font-weight: 300;
+  font-size: 19px;
+  leading-trim: NONE;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.left > button {
+  padding: 14px 37px;
+  border: 2px solid #458ff6;
+  border-radius: 55px;
+  background: transparent;
+  color: #458ff6;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 23px;
+  letter-spacing: 0%;
+}
+
+.left > button:hover {
+  background: #458ff6;
+  color: #fff;
+}
+.left {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 40px;
+  width: 440px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.our {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  text-align: center;
+  gap: 60px;
+}
+
+.item {
+  background: #e7e7e7;
+  width: 380px;
+  height: 380px;
+  display: flex;
+  align-items: start;
+  justify-content: space-around;
+  flex-direction: column;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: start;
+  transition: all 0.3s ease;
+}
+.item:hover {
+  color: white;
+  background: #5a98f2;
+  box-shadow: 10px 40px 50px 0px #e5e9f666;
+}
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  cursor: pointer;
+}
